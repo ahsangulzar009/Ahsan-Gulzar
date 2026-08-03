@@ -23,7 +23,9 @@ export const NAVIGATION_LINKS = [
 export const PROFILE = {
   name: "Ahsan Gulzar",
   role: "Full Stack Developer",
-  subheading:`I don't just write code — I build products that scale. Full-Stack Developer who turns ideas into fast, reliable, production-ready web applications — from backend architecture to seamless user experiences. I care about clean code, thoughtful design, and shipping solutions that actually work when real users show up.`,
+  subheading:`With 6+ months of hands-on experience in building scalable web applications across e-commerce, SaaS, and 
+enterprise domains using a variety of modern full-stack tools and technologies, I am passionate about solving 
+problems and exploring new technologies and techniques.`,
 };
 
 export const PROJECTS = [
