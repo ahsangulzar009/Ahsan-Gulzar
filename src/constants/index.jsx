@@ -23,7 +23,7 @@ export const NAVIGATION_LINKS = [
 export const PROFILE = {
   name: "Ahsan Gulzar",
   role: "Full Stack Developer",
-  subheading:`With 6+ months of hands-on experience in building scalable web applications across e-commerce, SaaS, and 
+  subheading:`With 1.5 years of hands-on experience in building scalable web applications across e-commerce, SaaS, and 
 enterprise domains using a variety of modern full-stack tools and technologies, I am passionate about solving 
 problems and exploring new technologies and techniques.`,
 };
