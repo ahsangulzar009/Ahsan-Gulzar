@@ -4,12 +4,14 @@ import project3 from "../assets/project3.png";
 import project4 from "../assets/project4.png";
 import project5 from "../assets/project5.png";
 import project6 from "../assets/project6.png";
+import project7 from "../assets/project7.png";
+import project8 from "../assets/project8.png";
 import personImage from "../assets/testimonial.jpg";
 
 
 import { RiJavascriptLine, RiReactjsLine, RiNextjsFill } from "react-icons/ri";
-import { DiNodejs } from "react-icons/di";
-import { SiMongodb, SiTailwindcss, SiRedux, SiTypescript, SiRedis, SiGithubactions, SiExpress, SiRabbitmq } from "react-icons/si";
+import { DiNodejs} from "react-icons/di";
+import { SiMongodb, SiTailwindcss, SiTypescript, SiRedis, SiGithubactions, SiExpress, SiRabbitmq, SiPython, SiFastapi, SiLangchain } from "react-icons/si";
 import { FaAws, FaDocker } from "react-icons/fa6";
 
 export const NAVIGATION_LINKS = [
@@ -22,13 +24,31 @@ export const NAVIGATION_LINKS = [
 
 export const PROFILE = {
   name: "Ahsan Gulzar",
-  role: "Full Stack Developer",
-  subheading:`With 1.5 years of hands-on experience in building scalable web applications across e-commerce, SaaS, and 
+  role: "FullStack AI Developer",
+  subheading:`With 1.5 years of hands-on experience in building scalable web applications across e-commerce, SaaS, Agents, RAG, and 
 enterprise domains using a variety of modern full-stack tools and technologies, I am passionate about solving 
 problems and exploring new technologies and techniques.`,
 };
 
 export const PROJECTS = [
+  {
+    id: 7,
+    title: "TripMate AI",
+    description:
+      "An AI travel assistant that plans trips from simple chat messages. Users describe what they want, and the assistant suggests destinations, finds flights, and builds a complete itinerary. It uses Tavily for live web search and Aviationstack for flight data. Conversations are saved in PostgreSQL using LangGraph checkpoints, so users can continue their trip planning anytime without losing context.",
+    techStack: ["FastAPI", "LangChain", "LangGraph", "Groq", "PostgreSQL", "Tavily", "Aviationstack"],
+    imgSrc: project7,
+    link: "https://github.com/ahsangulzar009/TripMate-AI---A-Multi-Agent-Travel-Planner",
+  },
+  {
+    id: 8,
+    title: "Airbnb Clone",
+    description:
+      "A full-stack property rental platform featuring listing creation, search and filtering, booking management, and user authentication. Containerized with Docker and deployed on AWS EC2, with a GitHub Actions CI/CD pipeline for automated builds and deployments.",
+    techStack: ["Next.js", "PostgreSQL", "Docker", "AWS EC2", "GitHub Actions"],
+    imgSrc: project8,
+    link: "http://47.130.181.141/",
+  },
   {
     id: 6,
     title: "Venfox",
@@ -57,24 +77,6 @@ export const PROJECTS = [
     techStack: ["NextJS", "Shadcn UI", "Convex Database", "Live blocks", "TipTap editor", "Clerk", "Tailwind CSS", "Zustand"],
     imgSrc: project4,
     link: "https://b-docx.vercel.app/",
-  },
-  {
-    id: 5,
-    title: "B. Meet (video and audio sharing)",
-    description:
-      "A real-time video and audio communication platform enabling seamless group meetings. It supports screen sharing, chat, and secure authentication for collaboration.",
-    techStack: ["NextJs", "TailwindCSS", "Shadcn UI", "OAuth Providers"],
-    imgSrc: project5,
-    link: "https://b-meet.vercel.app/",
-  },
-  {
-    id: 2,
-    title: "Personal Portfolio",
-    description:
-      "This is a fully responsive portfolio website built using HTML, CSS, and Tailwind CSS. The site showcases my skills, featured projects, and contact information in a clean and modern layout and seamless dark mode toggle for enhanced user experience.",
-    techStack: ["HTML", "Tailwind CSS"],
-    imgSrc: project2,
-    link: "https://tailwind-project-ahsan-s-projects-96f5cfc9.vercel.app/",
   },
   {
     id: 3,
@@ -112,6 +114,18 @@ export const SKILLS = [
     icon: <DiNodejs className="text-green-500 size-20 -mt-7 -mb-6" />,
   },
   {
+    name: "Python",
+    icon: <SiPython className="text-[#3776AB] size-9" />,
+  },
+  {
+    name: "FastAPI",
+    icon: <SiFastapi className="text-[#009688] size-9" />,
+  },
+  {
+    name: "LangChain",
+    icon: <SiLangchain className="text-[#1C3C3C] dark:text-white size-10 -mb-1" />,
+  },
+  {
     name: "MongoDB",
     icon: <SiMongodb className="text-green-600 size-9" />,
   },
@@ -132,12 +146,6 @@ export const SKILLS = [
   {
     name: "Tailwind CSS",
     icon: <SiTailwindcss className="text-teal-400 size-9" />,
-  },
-  {
-    name: "Zustand",
-    icon: (
-      <img src="/zustand.svg" alt="Zustand" className="size-12 -mb-2" />
-    )
   },
   {
     name: "HonoJs",
@@ -168,13 +176,13 @@ export const SKILLS = [
   {
     name: "RabbitMQ",
     icon: <SiRabbitmq className="text-[#FF6600] size-9 " />,
-  },
+  }
 ];
 
 export const EXPERIENCES = [
   {
-    yearRange: "Fabruary 2026 - present",
-    role: "Full Stack Developer",
+    yearRange: "Fab 2026 - Nov 2026",
+    role: "FullStack Developer",
     company: "Venofox",
     description:
       "Developed and maintained a full-stack eCommerce platform inspired by Shopify, implementing core marketplace features including product management, inventory handling, and order workflows while contributing to scalable application development and system optimization.",
@@ -197,12 +205,12 @@ export const EXPERIENCES = [
     techStack: ["HTML", "CSS", "Reactjs", "Tailwind CSS", "GSAP"],
   },
   {
-    yearRange: "2023 - 2024",
+    yearRange: "2025 - 2026",
     role: "Full Stack Developer",
     company: "Personal Project",
     description:
-      "Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.",
-    techStack: ["Javacript", "Reactjs", "Nodejs", "MongoDB", "Tailwind CSS", "JWT", "Redux Toolkit"],
+      "Built AI-powered and full-stack applications including TripMate AI (FastAPI, LangGraph, Groq) and an Airbnb clone deployed on AWS EC2 with Docker and GitHub Actions CI/CD.",
+    techStack: ["Python", "FastAPI", "LangGraph", "Next.js", "PostgreSQL", "Docker"],
   },
 ];
 
