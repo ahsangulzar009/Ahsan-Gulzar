@@ -56,7 +56,7 @@ const Contact = () => {
 
             <div className="mt-8 flex justify-center items-center space-x-6">
                <a
-                  href="https://www.linkedin.com/in/ahsan-gulzar-565418243?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "
+                  href="https://www.linkedin.com/in/ahsan-gulzar"
                   target='_blank'
                   rel='noopener noreferrer'
                   className='contact-icon'
@@ -65,7 +65,7 @@ const Contact = () => {
                   <BsLinkedin className='size-10 ' />
                </a>
                <a
-                  href="https://github.com/ahsanbhutta01 "
+                  href="https://www.github.com/ahsangulzar009 "
                   target='_blank'
                   rel='noopener noreferrer'
                   className='contact-icon'
