@@ -6,11 +6,12 @@ import project5 from "../assets/project5.png";
 import project6 from "../assets/project6.png";
 import project7 from "../assets/project7.png";
 import project8 from "../assets/project8.png";
+import project9 from "../assets/project9.png";
 import personImage from "../assets/testimonial.jpg";
 
 
 import { RiJavascriptLine, RiReactjsLine, RiNextjsFill } from "react-icons/ri";
-import { DiNodejs} from "react-icons/di";
+import { DiNodejs } from "react-icons/di";
 import { SiMongodb, SiTailwindcss, SiTypescript, SiRedis, SiGithubactions, SiExpress, SiRabbitmq, SiPython, SiFastapi, SiLangchain } from "react-icons/si";
 import { FaAws, FaDocker } from "react-icons/fa6";
 
@@ -31,6 +32,27 @@ problems and exploring new technologies and techniques.`,
 };
 
 export const PROJECTS = [
+  {
+    id: 9,
+    title: "InvoiceFlow AI",
+    description:
+      "An AI-powered invoice generator that helps freelancers and small businesses create, manage, and export professional invoices. Users can simply describe an invoice in plain language, and AI converts it into structured invoice data, including client details, line items, taxes, and totals. It also provides business profile management, complete invoice CRUD, live calculations, PDF export, and a dashboard with currency-wise financial statistics. Built from scratch with a clean architecture, organized project structure, and modern UI/UX.",
+    techStack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Prisma 7",
+      "Neon PostgreSQL",
+      "Zod",
+      "React Hook Form",
+      "LangChain",
+      "Google Gemini",
+    ],
+    imgSrc: project9,
+    link: "https://invoiceflow-aiinvoice.vercel.app",
+  }, ,
   {
     id: 7,
     title: "TripMate AI",
@@ -57,17 +79,6 @@ export const PROJECTS = [
     techStack: ["Next.js", "TypeScript", "Hono.js", "REST APIs", "TailwindCSS", "Primsa ORM", "PostgreSQL", "Zod"],
     imgSrc: project6,
     link: "https://admin.venfox.com",
-  },
-  {
-    id: 1,
-    title: "B. E-commerce Website",
-    description:
-      `A full-featured e-commerce website built with React and Node.js. It includes user authentication, product management, order management and an integrated payment gateway. <br/>
-      To check admin funtionality use these credentials: 
-    <span style="color: #e63946; font-size: 15px; font-weight: bold;margin-left:25px">example@gmail.com(123456)</span>`,
-    techStack: ["React", "Node.js", "Express", "MongoDB", " MongoDB", "Tailwind CSS", "Cloudinary", "Redux Toolkit"],
-    imgSrc: project1,
-    link: " https://b-ecommerce-xu3h.vercel.app/",
   },
   {
     id: 4,
@@ -189,20 +200,30 @@ export const EXPERIENCES = [
     techStack: ["TypeScript", "ReactJS", "NextJS", "HonoJS", "PostgresSQL", "Zod", "Zustand"],
   },
   {
+    yearRange: "2026",
+    role: "Full-Stack Developer",
+    company: "Fiverr Client",
+    description:
+      "Designed and developed InvoiceFlow, an AI-powered invoice generator from scratch. Implemented secure authentication, business profile management, complete invoice CRUD, AI-powered invoice generation using LangChain and Google Gemini, live tax calculations, PDF export, and an analytics dashboard. Focused on clean architecture, reusable components, responsive UI, and a well-structured codebase.",
+    techStack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Prisma 7",
+      "PostgreSQL",
+      "LangChain",
+      "Google Gemini",
+      "Zod",
+    ],
+  },
+  {
     yearRange: "2025 - 2026",
     role: "Full Stack Developer",
     company: "Personal Project",
     description:
       "Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.",
     techStack: ["TypeScript", "React.js", "Nextjs", "MongoDB"],
-  },
-  {
-    yearRange: "2023 - 2024",
-    role: "Frontend Developer",
-    company: "Personal Project ",
-    description:
-      "Designed and developed user interfaces for web applications using React.js. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.",
-    techStack: ["HTML", "CSS", "Reactjs", "Tailwind CSS", "GSAP"],
   },
   {
     yearRange: "2025 - 2026",
