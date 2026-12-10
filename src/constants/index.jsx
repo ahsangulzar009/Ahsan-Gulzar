@@ -26,9 +26,7 @@ export const NAVIGATION_LINKS = [
 export const PROFILE = {
   name: "Ahsan Gulzar",
   role: "FullStack AI Developer",
-  subheading:`With 1.5 years of hands-on experience in building scalable web applications across e-commerce, SaaS, Agents, RAG, and 
-enterprise domains using a variety of modern full-stack tools and technologies, I am passionate about solving 
-problems and exploring new technologies and techniques.`,
+  subheading:` I.m Full-Stack AI Developer with 1.5+ year of experience building SaaS, e-commerce, and AI-powered applications with Next.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. From multi-tenant platforms to LangChain and LangGraph agents, I focus on fast, reliable products that solve real business problems.`,
 };
 
 export const PROJECTS = [
