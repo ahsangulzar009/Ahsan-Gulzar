@@ -1,13 +1,9 @@
-import project1 from "../assets/project1.png";
-import project2 from "../assets/project2.png";
 import project3 from "../assets/project3.png";
 import project4 from "../assets/project4.png";
-import project5 from "../assets/project5.png";
 import project6 from "../assets/project6.png";
 import project7 from "../assets/project7.png";
 import project8 from "../assets/project8.png";
 import project9 from "../assets/project9.png";
-import personImage from "../assets/testimonial.jpg";
 
 
 import { RiJavascriptLine, RiReactjsLine, RiNextjsFill } from "react-icons/ri";
@@ -25,13 +21,13 @@ export const NAVIGATION_LINKS = [
 
 export const PROFILE = {
   name: "Ahsan Gulzar",
-  role: "FullStack AI Developer",
-  subheading:` I.m Full-Stack AI Developer with 1.5+ year of experience building SaaS, e-commerce, and AI-powered applications with Next.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. From multi-tenant platforms to LangChain and LangGraph agents, I focus on fast, reliable products that solve real business problems.`,
+  role: "Full-Stack AI Engineer",
+  subheading: `I'm a Full-Stack AI Developer with 2 year of experience building SaaS, e-commerce, and AI-powered applications with Next.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. From multi-tenant platforms to LangChain and LangGraph agents, I focus on fast, reliable products that solve real business problems.`,
 };
 
 export const PROJECTS = [
   {
-    id: 9,
+    id: 1,
     title: "InvoiceFlow AI",
     description:
       "An AI-powered invoice generator that helps freelancers and small businesses create, manage, and export professional invoices. Users can simply describe an invoice in plain language, and AI converts it into structured invoice data, including client details, line items, taxes, and totals. It also provides business profile management, complete invoice CRUD, live calculations, PDF export, and a dashboard with currency-wise financial statistics. Built from scratch with a clean architecture, organized project structure, and modern UI/UX.",
@@ -50,27 +46,9 @@ export const PROJECTS = [
     ],
     imgSrc: project9,
     link: "https://invoiceflow-aiinvoice.vercel.app",
-  }, ,
-  {
-    id: 7,
-    title: "TripMate AI",
-    description:
-      "An AI travel assistant that plans trips from simple chat messages. Users describe what they want, and the assistant suggests destinations, finds flights, and builds a complete itinerary. It uses Tavily for live web search and Aviationstack for flight data. Conversations are saved in PostgreSQL using LangGraph checkpoints, so users can continue their trip planning anytime without losing context.",
-    techStack: ["FastAPI", "LangChain", "LangGraph", "Groq", "PostgreSQL", "Tavily", "Aviationstack"],
-    imgSrc: project7,
-    link: "https://github.com/ahsangulzar009/TripMate-AI---A-Multi-Agent-Travel-Planner",
   },
   {
-    id: 8,
-    title: "Airbnb Clone",
-    description:
-      "A full-stack property rental platform featuring listing creation, search and filtering, booking management, and user authentication. Containerized with Docker and deployed on AWS EC2, with a GitHub Actions CI/CD pipeline for automated builds and deployments.",
-    techStack: ["Next.js", "PostgreSQL", "Docker", "AWS EC2", "GitHub Actions"],
-    imgSrc: project8,
-    link: "http://47.130.181.141/",
-  },
-  {
-    id: 6,
+    id: 2,
     title: "Venfox",
     description:
       "Contributed to a production-grade full-stack platform during internship. Built and integrated REST API endpoints, fixed UI performance issues, and connected frontend components with backend systems. Worked closely with senior developers in an agile environment to deliver real features used in production.",
@@ -79,21 +57,39 @@ export const PROJECTS = [
     link: "https://admin.venfox.com",
   },
   {
+    id: 3,
+    title: "Airbnb Clone",
+    description:
+      "A full-stack property rental platform featuring listing creation, search and filtering, booking management, and user authentication. Containerized with Docker and deployed on AWS EC2, with a GitHub Actions CI/CD pipeline for automated builds and deployments.",
+    techStack: ["Next.js", "PostgreSQL", "Docker", "AWS EC2", "GitHub Actions"],
+    imgSrc: project8,
+    link: "http://47.130.181.141/",
+  },
+  {
     id: 4,
+    title: "TripMate AI",
+    description:
+      "An AI travel assistant that plans trips from simple chat messages. Users describe what they want, and the assistant suggests destinations, finds flights, and builds a complete itinerary. It uses Tavily for live web search and Aviationstack for flight data. Conversations are saved in PostgreSQL using LangGraph checkpoints, so users can continue their trip planning anytime without losing context.",
+    techStack: ["FastAPI", "LangChain", "LangGraph", "Groq", "PostgreSQL", "Tavily", "Aviationstack"],
+    imgSrc: project7,
+    link: "https://github.com/ahsangulzar009/TripMate-AI---A-Multi-Agent-Travel-Planner",
+  },
+  {
+    id: 5,
+    title: "Companies Review System",
+    description: "Company Reviews System lets users share honest experiences and explore genuine company ratings. It helps people make informed decisions through real customer feedback, building a clear picture of company performance.",
+    techStack: ["React", "TailwindCSS", "ShadcnUI", "NextJs", "TypeScript", "JavaScript", "NodeJs",],
+    imgSrc: project3,
+    link: "https://companies-review-system.vercel.app/"
+  },
+  {
+    id: 6,
     title: "B-Docs – Real-time Collaborative Document",
     description:
       "A collaborative document editing platform that allows multiple users to edit in real-time. It features live cursors, version history, and user authentication for secure collaboration.",
     techStack: ["NextJS", "Shadcn UI", "Convex Database", "Live blocks", "TipTap editor", "Clerk", "Tailwind CSS", "Zustand"],
     imgSrc: project4,
     link: "https://b-docx.vercel.app/",
-  },
-  {
-    id: 3,
-    title: "Companies Review System",
-    description: "Company Reviews System lets users share honest experiences and explore genuine company ratings. It helps people make informed decisions through real customer feedback, building a clear picture of company performance.",
-    techStack: ["React", "TailwindCSS", "ShadcnUI", "NextJs", "TypeScript", "JavaScript", "NodeJs",],
-    imgSrc: project3,
-    link: "https://companies-review-system.vercel.app/"
   },
 ];
 
@@ -238,16 +234,15 @@ export const EDUCATION = [
     id: 1,
     degree: "Bachelor of Information Technology",
     institution: "Quaid-I-Azam University, Islamabad",
-    duration: "2021 - 2025",
+    duration: "2020 - 2024",
     description:
       "Graduated with honors in Information Technology, focusing on algorithms, data structures, and Full Stack development. Completed a \"Financial Advisor\"  project on scalable cloud architectures.",
   }
 ];
 
 export const TESTIMONIAL = {
-  name: "Ali Zain",
-  title: "CEO, TechCorp",
+  name: "Arslan Anjum",
+  title: "Co-Founder, Vynodev IT, Sialkot",
   quote:
-    "Working with \"Ahsan Gulzar\" was a game-changer. His expertise in full-stack development helped us scale our product with ease. His attention to detail and passion for quality are unmatched.",
-  image: personImage,
+    "Throughout his employment, Ahsan demonstrated professionalism, dedication, technical competence, and a willingness to learn and take on new challenges. We appreciate his contributions to the company."
 };

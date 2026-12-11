@@ -1,7 +1,8 @@
-import React, { useEffect, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 import { TESTIMONIAL } from '../constants/index'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { FiUser } from 'react-icons/fi';
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -9,50 +10,50 @@ const Testimonials = () => {
    const testimonialRef = useRef(null)
 
    useEffect(() => {
-               const ctx = gsap.context(() => {
-                  gsap.from('.testimonial-image', {
-                     opacity: 0,
-                     scale:0.8,
-                     duration: 1,
-                     ease: "power3.out",
-                     stagger: 0.3,
-                     scrollTrigger: {
-                        trigger: testimonialRef.current,
-                        start: "top 80%",
-                        toggleActions: "play none none none"
-                     }
-                  })
+      const ctx = gsap.context(() => {
+         gsap.from('.testimonial-image', {
+            opacity: 0,
+            scale: 0.8,
+            duration: 1,
+            ease: "power3.out",
+            stagger: 0.3,
+            scrollTrigger: {
+               trigger: testimonialRef.current,
+               start: "top 80%",
+               toggleActions: "play none none none"
+            }
+         })
 
-                  gsap.from(".testimonial-qoute", {
-                     opacity:0,
-                     y:30,
-                     duration:1,
-                     ease:"power3.out",
-                     delay:0.4,
-                     scrollTrigger:{
-                        trigger:testimonialRef.current,
-                        start:"top 80%",
-                        toggleActions:"play none none none"
-                     }
+         gsap.from(".testimonial-qoute", {
+            opacity: 0,
+            y: 30,
+            duration: 1,
+            ease: "power3.out",
+            delay: 0.4,
+            scrollTrigger: {
+               trigger: testimonialRef.current,
+               start: "top 80%",
+               toggleActions: "play none none none"
+            }
 
-                  })
+         })
 
-                  gsap.from(".testmonial-info", {
-                     opacity:0,
-                     y:20,
-                     duration:1,
-                     ease:0.4,
-                     scrollTrigger:{
-                        trigger:testimonialRef.current,
-                        start:"top 80%",
-                        toggleActions:"play none none none"
-                     }
-                  })
+         gsap.from(".testmonial-info", {
+            opacity: 0,
+            y: 20,
+            duration: 1,
+            ease: 0.4,
+            scrollTrigger: {
+               trigger: testimonialRef.current,
+               start: "top 80%",
+               toggleActions: "play none none none"
+            }
+         })
 
-               }, testimonialRef)
-         
-               return ()=>ctx.revert()
-            }, [])
+      }, testimonialRef)
+
+      return () => ctx.revert()
+   }, [])
 
    return (
       <section className="py-16" id='testimonial' ref={testimonialRef}>
@@ -63,14 +64,25 @@ const Testimonials = () => {
 
          <div className="px-4">
             <div className="testimonial-image flex flex-col items-center text-center">
-               <img
-                  src={TESTIMONIAL.image}
-                  alt={TESTIMONIAL.name}
-                  className='size-24 mb-6 rounded-full border-4 object-cover'
-               />
-               <blockquote className=' testimonial-qoute max-w-xl text-lg loading-relaxed lg:text-2xl'>
+               {TESTIMONIAL.image ? (
+                  <img
+                     src={TESTIMONIAL.image}
+                     alt={TESTIMONIAL.name}
+                     className="size-24 mb-6 rounded-full border-4 object-cover"
+                  />
+               ) : (
+                  <div
+                     className="size-24 mb-6 rounded-full border-4 flex items-center justify-center bg-muted text-muted-foreground bg-gray-600"
+                     aria-label={TESTIMONIAL.name}
+                  >
+                     <FiUser className="size-10" />
+                  </div>
+               )}
+
+               <blockquote className="testimonial-quote max-w-xl text-lg leading-relaxed lg:text-2xl">
                   &quot;{TESTIMONIAL.quote}&quot;
                </blockquote>
+
                <div className="testimonial-info mt-4 text-lg">
                   <p>{TESTIMONIAL.name}</p>
                   <p className="text-sm">{TESTIMONIAL.title}</p>
