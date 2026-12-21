@@ -21,7 +21,7 @@ export const NAVIGATION_LINKS = [
 
 export const PROFILE = {
   name: "Ahsan Gulzar",
-  role: "Full-Stack AI Engineer",
+  role: "Full-Stack AI Developer",
   subheading: `I'm a Full-Stack AI Developer with 2 year of experience building SaaS, e-commerce, and AI-powered applications with Next.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. From multi-tenant platforms to LangChain and LangGraph agents, I focus on fast, reliable products that solve real business problems.`,
 };
 
